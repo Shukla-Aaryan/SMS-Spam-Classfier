@@ -149,7 +149,7 @@ streamlit run app.py
 
 ### 5️⃣ Open in Browser
 
-After the server starts, open:
+After the server starts, open the link by pressing crtl and click on it.
 
 ```
 http://localhost:8501
